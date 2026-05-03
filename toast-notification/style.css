@@ -1,0 +1,85 @@
+#buttons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20rem;
+}
+
+.btn{
+    padding: 10px 20px;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn.btn-success {
+    background-color: #4CAF50;
+    color: #fff;
+}
+.btn.btn-error {
+    background-color: #f44336;
+    color: #fff;
+}
+.btn-invalid {
+    background-color: #9e9e9e;
+    color: #fff;
+}  
+
+#toast-container {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: none;
+    width: 200px;
+
+    transform: translateX(50px);
+    animation: slideIn 1s ease forwards;
+
+}
+
+.toast{
+    position: relative;
+    margin: 5px 0;
+    background-color: #fff;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 3px;   
+
+ 
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+.toast::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: red;
+}
+
+.toast.btn-success::before {
+    background-color: #4CAF50;
+}
+
+.toast.btn-error::before {
+    background-color: #e91010;
+}
+
+.toast.btn-invalid::before {
+    background-color: #d3bf0d;
+}
